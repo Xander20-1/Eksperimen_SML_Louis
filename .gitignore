@@ -1,0 +1,7 @@
+
+env_analisis/
+.conda/
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
